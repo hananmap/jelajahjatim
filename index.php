@@ -20,7 +20,7 @@ $n_kota = ambil_satu("SELECT COUNT(DISTINCT kota) AS n FROM destinasi");
 $judul = 'Beranda';
 $tanpa_banner = true;
 $lebar_penuh = true;
-include 'includes/heade.php';
+include 'includes/header.php';
 ?>
 
 <section class="hero-besar">
