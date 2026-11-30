@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 JELAJAH JATIM - Proyek Akhir Workshop Web dan Teknologi (Kelompok 2)
 
 CARA MENJALANKAN (XAMPP)
@@ -21,11 +20,3 @@ DATA
 Harga tiket, status dan agenda di database.sql diambil dari sumber yang tercantum (kolom "sumber").
 Harga dan jadwal bisa berubah, jadi cek ulang ke pengelola resmi dan perbarui lewat Panel Admin.
 Harga akhir pekan dihitung untuk hari Sabtu dan Minggu (hari libur nasional belum otomatis).
-||||||| empty tree
-=======
-Admin    : admin / admin123
-Pengguna : user / user123
-
-Gambar bisa diunggah lewat Panel Admin (JPG/PNG/WEBP maksimal 2 MB), tanpa gambar akan tampil kotak warna
-
->>>>>>> bff2327c8f9a12ee9e6ed9b54f6c12454683f5ea
